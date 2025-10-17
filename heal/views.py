@@ -14,7 +14,7 @@ def upload(request):
        form = uploadform(request.POST)
        print(request.POST)
        if form.is_valid():
-           form.save()
+           form.save()j
        
 
     return render(request,'form.html',{'form': uploadform})
